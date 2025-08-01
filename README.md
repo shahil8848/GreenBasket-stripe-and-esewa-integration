@@ -58,9 +58,6 @@ To configure the app:
 
 ### 🏠 Homepage
 
-<img width="1920" height="3761" alt="home" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/esewapaymentconfirmation.png" />
-
-
 <img width="1920" height="3761" alt="home" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/customer%20home%20page.png" />
 
 ### 📱 Product Catalog
@@ -94,6 +91,9 @@ To configure the app:
 
 ### Esewa
 <img width="1920" height="1473" alt="product-list" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/esewa.png" />
+
+
+<img width="1920" height="3761" alt="home" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/esewapaymentconfirmation.png" />
 
 
 ## 🚀 Getting Started Locally
