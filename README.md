@@ -54,6 +54,48 @@ To configure the app:
 
 ---
 
+## 📸 Screenshots
+
+### 🏠 Homepage
+
+<img width="1920" height="3761" alt="home" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/esewapaymentconfirmation.png" />
+
+
+<img width="1920" height="3761" alt="home" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/customer%20home%20page.png" />
+
+### 📱 Product Catalog
+
+<img width="1920" height="1556" alt="all-produts" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/producct%20after%20search%20page.png" />
+
+### 🔍 Product Details
+
+<img width="1920" height="2093" alt="product-details" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/product%20detail%20page.png" />
+
+### 🛒 Shopping Cart
+
+<img width="1920" height="868" alt="cart" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/ordersummmary%20page.png" />
+
+### 📦 Order History
+
+<img width="1920" height="1333" alt="my-orders" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/my_order.png" />
+
+### ➕ Add Product (Seller)
+
+<img width="1920" height="953" alt="add-product" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/adminaddproduct.png" />
+
+
+### 📊 List of Products (Seller)
+
+<img width="1920" height="1473" alt="product-list" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/adminallproduct.png" />
+
+
+### Stripe
+<img width="1920" height="1473" alt="product-list" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/stripe.png" />
+
+### Esewa
+<img width="1920" height="1473" alt="product-list" src="https://github.com/shahil8848/GreenBasket-stripe-and-esewa-integration/blob/main/screenshots%20and%20reports/esewa.png" />
+
+
 ## 🚀 Getting Started Locally
 
 ```bash
